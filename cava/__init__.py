@@ -1,6 +1,6 @@
 from .widget import CavaWidget
 
 NAME = "Cava"
-ICON = "equalizer-duotone"
+ICON = "equalizer"
 
 BAR_WIDGET = CavaWidget
